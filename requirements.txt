@@ -1,0 +1,6 @@
+google-adk>=0.0.1
+litellm>=1.0.0
+FlagEmbedding>=1.2.0
+torch
+transformers
+numpy
